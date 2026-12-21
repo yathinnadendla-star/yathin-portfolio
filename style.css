@@ -251,3 +251,21 @@ footer p {
         font-size: 32px;
     }
 }
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.food-card img {
+    transition: transform 0.5s ease;
+}
+
+.food-card:hover img {
+    transform: scale(1.06);
+}
